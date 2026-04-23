@@ -1,0 +1,302 @@
+/* =====================================
+   CUSTOMER ORDERS - LUXURY THEME
+===================================== */
+
+/* INHERITS .cust-lux-body & .cust-lux-main FROM CUSTOMERDASHBOARD.CSS FOR SIDEBAR STABILITY */
+
+/* HEADER */
+.order-header-lux {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  padding: 30px 40px;
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 30px rgba(31, 56, 82, 0.05);
+}
+
+.order-title-lux {
+  font-size: 2.2rem;
+  font-weight: 900;
+  color: #1A3B5C;
+  margin-bottom: 5px;
+  letter-spacing: -0.5px;
+}
+
+.order-subtitle-lux {
+  font-size: 1.05rem;
+  color: #556877;
+  margin: 0;
+}
+
+.order-count-badge {
+  background: #2980b9;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 30px;
+  font-weight: 800;
+  font-size: 1.1rem;
+  box-shadow: 0 5px 15px rgba(41, 128, 185, 0.2);
+}
+
+/* LIST CONTAINER */
+.order-list-lux {
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* INDIVIDUAL ORDER CARD */
+.order-glass-card {
+  background: rgba(255, 255, 255, 0.55);
+  backdrop-filter: blur(12px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.7);
+  box-shadow: 0 10px 30px rgba(31, 56, 82, 0.08);
+  overflow: hidden;
+  transition: transform 0.3s;
+}
+
+.order-glass-card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 40px rgba(31, 56, 82, 0.12);
+}
+
+/* CARD HEADER */
+.order-card-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 30px;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.6);
+  background: rgba(255, 255, 255, 0.3);
+}
+
+.order-id-lux {
+  margin: 0;
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1A3B5C;
+}
+
+.order-status-badge {
+  padding: 8px 18px;
+  border-radius: 20px;
+  font-weight: 700;
+  font-size: 0.9rem;
+}
+
+.status-shipped { background: #d4edda; color: #155724; }
+.status-processing { background: #fff3cd; color: #856404; }
+.status-delivered { background: #cce5ff; color: #004085; }
+
+/* PRODUCTS CONTAINER */
+.order-products-glass {
+  padding: 10px 30px;
+}
+
+.order-product-row {
+  display: flex;
+  align-items: center;
+  padding: 20px 0;
+  border-bottom: 1px dashed rgba(26, 59, 92, 0.15);
+}
+
+.order-product-row:last-child {
+  border-bottom: none;
+}
+
+.order-product-img-box img {
+  width: 80px;
+  height: 80px;
+  object-fit: cover;
+  border-radius: 12px;
+  box-shadow: 0 5px 15px rgba(0,0,0,0.08);
+  transition: transform 0.3s;
+}
+
+.order-product-img-box img:hover {
+  transform: scale(1.08);
+}
+
+.order-product-info {
+  flex: 1;
+  padding-left: 20px;
+}
+
+.order-product-name {
+  font-size: 1.15rem;
+  font-weight: 700;
+  color: #1A3B5C;
+  text-decoration: none;
+  display: block;
+  margin-bottom: 5px;
+  transition: color 0.3s;
+}
+
+.order-product-name:hover {
+  color: #2980b9;
+}
+
+.order-product-meta {
+  color: #556877;
+  margin: 0;
+  font-size: 0.95rem;
+}
+
+.order-product-price {
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: #e74c3c; /* Matches exact orange price across shop */
+}
+
+/* CARD FOOTER */
+.order-card-footer {
+  padding: 20px 30px;
+  background: rgba(255, 255, 255, 0.4);
+  border-top: 1px solid rgba(255, 255, 255, 0.6);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.order-total-lux {
+  margin: 0;
+  font-size: 1.1rem;
+  color: #556877;
+  font-weight: 600;
+}
+
+.order-total-lux span {
+  font-size: 1.4rem;
+  font-weight: 800;
+  color: #1A3B5C;
+  margin-left: 10px;
+}
+
+/* ACTION BUTTONS */
+.order-actions-lux {
+  display: flex;
+  gap: 15px;
+}
+
+.btn-track-lux, .btn-invoice-lux {
+  padding: 10px 20px;
+  border-radius: 12px;
+  font-weight: 700;
+  font-size: 0.95rem;
+  text-decoration: none;
+  border: none;
+  transition: all 0.3s;
+  display: flex;
+  align-items: center;
+}
+
+.btn-track-lux {
+  background: #2980b9;
+  color: white;
+  box-shadow: 0 4px 15px rgba(41, 128, 185, 0.2);
+}
+
+.btn-track-lux:hover {
+  background: #1A3B5C;
+  transform: translateY(-2px);
+}
+
+.btn-invoice-lux {
+  background: white;
+  color: #1A3B5C;
+  border: 1px solid #c7e3f9;
+}
+
+.btn-invoice-lux:hover {
+  background: #e3f2fd;
+  color: #2980b9;
+}
+
+/* TRACKING UI EXPANSION */
+.order-tracking-glass {
+  border-top: 1px solid rgba(255,255,255,0.6);
+  background: rgba(244, 249, 255, 0.6);
+}
+
+.tracking-title-lux {
+  color: #1A3B5C;
+  font-weight: 800;
+}
+
+.progress-track-lux {
+  display: flex;
+  justify-content: space-between;
+  position: relative;
+  padding: 20px 0;
+}
+
+.progress-track-lux::before {
+  content: '';
+  position: absolute;
+  top: 50%;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: #c7e3f9;
+  z-index: 1;
+}
+
+.progress-track-lux .step {
+  position: relative;
+  z-index: 2;
+  text-align: center;
+  background: #fdfdfd;
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  font-size: 1.2rem;
+  color: #a0b6c7;
+  border: 3px solid #c7e3f9;
+  transition: all 0.3s;
+}
+
+.progress-track-lux .step span {
+  position: absolute;
+  top: 60px;
+  font-size: 0.85rem;
+  font-weight: 700;
+  color: #556877;
+}
+
+.progress-track-lux .step.active {
+  background: #2980b9;
+  color: white;
+  border-color: #2980b9;
+  box-shadow: 0 5px 15px rgba(41, 128, 185, 0.3);
+}
+
+.progress-track-lux .step.active span {
+  color: #2980b9;
+}
+
+/* RESPONSIVE */
+@media (max-width: 900px) {
+  .order-card-footer {
+    flex-direction: column;
+    gap: 20px;
+    align-items: stretch;
+  }
+  
+  .order-actions-lux {
+    justify-content: stretch;
+  }
+  
+  .btn-track-lux, .btn-invoice-lux {
+    flex: 1;
+    justify-content: center;
+  }
+}

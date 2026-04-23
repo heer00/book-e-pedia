@@ -1,0 +1,194 @@
+/* =====================================
+   REGISTRATION - LIGHT BLUE THEME
+===================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@200;300;400;500;600;700&display=swap');
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: 'Poppins', sans-serif;
+}
+
+/* ===============================
+   PAGE BACKGROUND
+================================ */
+
+.reg-body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  min-height: 100vh;
+  width: 100vw;
+  background: linear-gradient(to bottom, #c7e3f9, #e4f2fd);
+  padding: 40px 20px;
+}
+
+/* ===============================
+   CONTAINER
+================================ */
+
+.reg-container {
+  max-width: 900px;
+  width: 100%;
+  padding: 40px 30px;
+  border-radius: 25px;
+  background: #f4f9ff;
+  box-shadow: 0 25px 50px rgba(31, 78, 121, 0.15);
+  border: 1px solid rgba(31, 78, 121, 0.08);
+}
+
+/* ===============================
+   TITLE
+================================ */
+
+.reg-container .reg-title {
+  font-size: 30px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 30px;
+  color: #1f4e79;
+  position: relative;
+}
+
+.reg-container .reg-title::before {
+  content: "";
+  position: absolute;
+  left: 50%;
+  transform: translateX(-50%);
+  bottom: -10px;
+  height: 4px;
+  width: 60px;
+  border-radius: 10px;
+  background: linear-gradient(135deg, #1f4e79, #2f6da3);
+}
+
+/* ===============================
+   FORM GRID
+================================ */
+
+.reg-content form .reg-user-details {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  margin: 30px 0;
+}
+
+form .reg-user-details .reg-input-box {
+  margin-bottom: 20px;
+  width: calc(50% - 15px);
+}
+
+/* ===============================
+   LABELS
+================================ */
+
+form .reg-input-box span.reg-details {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 6px;
+  color: #233647;
+}
+
+/* ===============================
+   INPUT FIELDS
+================================ */
+
+.reg-user-details .reg-input-box input,
+.reg-user-details .reg-input-box select {
+  height: 48px;
+  width: 100%;
+  font-size: 15px;
+  border-radius: 14px;
+  padding-left: 15px;
+  border: 1px solid #d0e6fa;
+  background: #ffffff;
+  transition: 0.3s ease;
+}
+
+.reg-user-details .reg-input-box input:focus,
+.reg-user-details .reg-input-box select:focus {
+  outline: none;
+  border-color: #2f6da3;
+  box-shadow: 0 0 0 3px rgba(47, 109, 163, 0.2);
+}
+
+/* ===============================
+   GENDER & DOB
+================================ */
+
+form .gender-date-wrapper {
+  display: flex;
+  justify-content: space-between;
+  width: 100%;
+  margin-bottom: 20px;
+}
+
+form .gender-date-wrapper .reg-input-box {
+  width: calc(50% - 15px);
+}
+
+/* ===============================
+   ERROR STYLING
+================================ */
+
+.error-input {
+  border-color: #d32f2f !important;
+}
+
+.error-message {
+  color: #d32f2f;
+  font-size: 14px;
+  margin-top: 5px;
+}
+
+/* ===============================
+   SUBMIT BUTTON
+================================ */
+
+.reg-button {
+  display: block;
+  width: 100%;
+  max-width: 600px;
+  margin: 40px auto 10px auto;
+  padding: 14px 0;
+  border: none;
+  border-radius: 50px;
+  font-size: 17px;
+  font-weight: 600;
+  cursor: pointer;
+  color: #fff;
+  background: linear-gradient(135deg, #1f4e79, #2f6da3);
+  box-shadow: 0 12px 30px rgba(31, 78, 121, 0.35);
+  transition: all 0.3s ease;
+}
+
+.reg-button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 18px 40px rgba(31, 78, 121, 0.45);
+}
+
+.reg-button:active {
+  transform: translateY(0);
+  box-shadow: 0 8px 18px rgba(31, 78, 121, 0.35);
+}
+
+/* ===============================
+   RESPONSIVE
+================================ */
+
+@media (max-width: 768px) {
+
+  form .reg-user-details .reg-input-box {
+    width: 100%;
+  }
+
+  form .gender-date-wrapper {
+    flex-direction: column;
+  }
+
+  form .gender-date-wrapper .reg-input-box {
+    width: 100%;
+  }
+}

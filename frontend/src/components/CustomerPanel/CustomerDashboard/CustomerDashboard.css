@@ -1,0 +1,231 @@
+/* =====================================
+   CUSTOMER DASHBOARD - LUXURY THEME
+===================================== */
+
+.cust-lux-body {
+  display: flex;
+  min-height: 100vh;
+  background: linear-gradient(135deg, #a7cfee, #d7eefb); /* The signature D3E8F9 variant gradient */
+  font-family: 'Inter', 'Segoe UI', sans-serif;
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* MAIN CONTENT */
+.cust-lux-main {
+  flex: 1;
+  padding: 40px 50px;
+  width: auto;
+  margin-left: 0;
+}
+
+/* ===============================
+   PROFILE GLASS CARD
+=============================== */
+.cust-profile-glass {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  
+  background: rgba(255, 255, 255, 0.45);
+  backdrop-filter: blur(16px);
+  -webkit-backdrop-filter: blur(16px);
+  border-radius: 20px;
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  box-shadow: 0 10px 40px rgba(31, 56, 82, 0.08);
+  
+  padding: 40px 50px;
+  transition: transform 0.4s ease;
+}
+
+.cust-profile-glass:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 15px 45px rgba(31, 56, 82, 0.12);
+}
+
+/* DETAILS */
+.cust-profile-title {
+  font-size: 2.8rem;
+  font-weight: 900;
+  color: #1A3B5C;
+  letter-spacing: -1px;
+  margin-bottom: 10px;
+}
+
+.cust-profile-stat {
+  font-size: 1.15rem;
+  color: #556877;
+}
+
+/* EDIT BUTTON */
+.btn-cust-lux {
+  display: inline-block;
+  padding: 12px 30px;
+  background: #2980b9;
+  color: white;
+  border-radius: 12px;
+  text-decoration: none;
+  font-weight: 700;
+  font-size: 1rem;
+  transition: all 0.3s;
+  border: none;
+}
+
+.btn-cust-lux:hover {
+  background: #1A3B5C;
+  color: white;
+  transform: translateY(-2px);
+  box-shadow: 0 5px 15px rgba(26, 59, 92, 0.2);
+}
+
+/* AVATAR */
+.cust-profile-avatar-lux img {
+  width: 110px;
+  height: 110px;
+  border-radius: 50%;
+  border: 4px solid white;
+  box-shadow: 0 5px 20px rgba(0,0,0,0.1);
+  object-fit: cover;
+}
+
+/* ===============================
+   LIBRARY SECTION
+=============================== */
+.library-lux-container {
+  margin-top: 50px;
+}
+
+.library-lux-title {
+  font-size: 2.2rem;
+  font-weight: 800;
+  color: #1A3B5C;
+}
+
+/* GRID */
+.cust-library-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(240px, 1fr));
+  gap: 30px;
+}
+
+/* BOOK CARD */
+.cust-book-glass-card {
+  background: rgba(255, 255, 255, 0.5);
+  backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.6);
+  border-radius: 16px;
+  box-shadow: 0 8px 25px rgba(31, 56, 82, 0.06);
+  overflow: hidden;
+  transition: all 0.4s cubic-bezier(0.175, 0.885, 0.32, 1.275);
+  display: flex;
+  flex-direction: column;
+}
+
+.cust-book-glass-card:hover {
+  transform: translateY(-10px);
+  box-shadow: 0 15px 35px rgba(31, 56, 82, 0.15);
+  background: rgba(255, 255, 255, 0.65);
+}
+
+/* IMAGE */
+.cust-book-img-box {
+  width: 100%;
+  height: 300px;
+  overflow: hidden;
+}
+
+.cust-book-img-box img {
+  width: 100%;
+  height: 100%;
+  object-fit: contain;
+  background: white;
+  transition: transform 0.4s;
+}
+
+.cust-book-glass-card:hover .cust-book-img-box img {
+  transform: scale(1.05);
+}
+
+/* DETAILS */
+.cust-book-lux-details {
+  padding: 20px;
+  text-align: center;
+}
+
+.cust-book-lux-name {
+  font-size: 1.15rem;
+  color: #1A3B5C;
+  font-weight: 800;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  margin-bottom: 20px;
+}
+
+/* ICONS */
+.cust-book-lux-formats {
+  display: flex;
+  justify-content: center;
+  gap: 12px;
+}
+
+.format-icon-lux {
+  width: 38px;
+  height: 38px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: rgba(255, 255, 255, 0.8);
+  color: #1A3B5C;
+  border-radius: 50%;
+  font-size: 1.1rem;
+  transition: all 0.3s;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+  text-decoration: none;
+}
+
+.format-icon-lux:hover {
+  background: #2980b9;
+  color: white;
+  transform: translateY(-3px);
+  box-shadow: 0 6px 15px rgba(41, 128, 185, 0.3);
+}
+
+/* EMPTY LIBRARY */
+.cust-empty-glass {
+  background: rgba(255, 255, 255, 0.4);
+  backdrop-filter: blur(10px);
+  border-radius: 20px;
+  border: 1px dashed rgba(26, 59, 92, 0.3);
+  padding: 60px 20px;
+  color: #556877;
+  font-size: 1.15rem;
+}
+
+.empty-icon-lux {
+  font-size: 3rem;
+  color: #a0b6c7;
+}
+
+/* ===============================
+   RESPONSIVE
+=============================== */
+@media (max-width: 900px) {
+  .cust-lux-main {
+    margin-left: 0;
+    width: 100%;
+    padding: 30px 20px;
+    margin-top: 80px; /* Give room space due to likely mobile sidebar */
+  }
+
+  .cust-profile-glass {
+    flex-direction: column-reverse;
+    text-align: center;
+    padding: 30px;
+  }
+
+  .cust-profile-avatar-lux {
+    margin-bottom: 20px;
+  }
+}
